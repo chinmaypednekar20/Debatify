@@ -82,7 +82,7 @@ Debatify/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/chinmaypednekar20/Debatify.git
+git clone https://github.com/HarshPuranik/Debatify.git
 cd Debatify
 ```
 
